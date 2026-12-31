@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quanto posso gastar por dia até o próximo salário? Calculadora grátis em 3 números</title>
+<meta name="description" content="Calcule quanto pode gastar por dia até o próximo salário e a data do seu Mar Vermelho com 3 números: Saldo Inicial, Entrada mensal e Saída mensal. Grátis, sem cadastro.">
+<link rel="canonical" href="https://jhonnysabino.github.io/planilha-financeira-2027/gasto-diario-2027/">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#000;color:#e5e5e5;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 20px 96px}
+h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.18;color:#fff;margin:0 0 14px;letter-spacing:-.02em}
+h2{font-size:1.35rem;color:#fff;margin:44px 0 12px;letter-spacing:-.01em}
+h3{font-size:1.05rem;color:#fff;margin:24px 0 8px}
+p,li{color:#d4d4d4}a{color:#fff}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#4ade80}
+.answer{border:1px solid #262626;background:#171717;border-radius:16px;padding:22px;margin:22px 0}
+.answer p:first-child{margin-top:0}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#fff;color:#000;font-weight:700;text-decoration:none;border-radius:12px;padding:13px 20px;margin:10px 0}
+.cta:hover{background:#e5e5e5}
+.secondary{display:inline-block;border:1px solid #525252;color:#fff;text-decoration:none;border-radius:12px;padding:11px 18px;margin:6px 6px 6px 0}
+.tablewrap{overflow-x:auto;border:1px solid #262626;border-radius:12px;margin:16px 0}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:14px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #262626;vertical-align:top}
+th{background:#171717;color:#fff;font-weight:700}
+code{background:#171717;border:1px solid #262626;border-radius:6px;padding:2px 6px;color:#4ade80;font-size:.9em}
+.decoy{border:1px solid #525252;background:#171717;border-radius:16px;padding:22px;margin:26px 0}
+.decoy .eyebrow{color:#4ade80}
+details{border:1px solid #262626;background:#171717;border-radius:12px;padding:12px 16px;margin:12px 0}
+summary{cursor:pointer;color:#fff;font-weight:600}
+.calc{border:1px solid #262626;background:#171717;border-radius:16px;padding:22px;margin:22px 0}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0}
+.calc label{display:block;font-size:13px;color:#d4d4d4;font-weight:600}
+.calc input{width:100%;margin-top:6px;background:#000;border:1px solid #404040;border-radius:10px;color:#fff;padding:11px 12px;font-size:16px}
+.calc input:focus{outline:2px solid #525252}
+#calc-result{background:#000;border:1px solid #262626;border-radius:12px;padding:16px;margin-top:14px;font-size:15px}
+#calc-result strong{color:#4ade80}
+footer{border-top:1px solid #262626;margin-top:56px;padding-top:20px;font-size:13px;color:#a3a3a3}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Quanto posso gastar por dia até o próximo salário?", "acceptedAnswer": {"@type": "Answer", "text": "Some o Saldo Inicial com as Entradas que chegam até o próximo salário, subtraia as Contas Fixas e o valor que quer reservar, e divida o resultado pelos dias que faltam. Se o mês fecha no negativo, o Gasto Diário é (Saída mensal − Entrada mensal) ÷ 30: é a taxa em que o saldo derrete e que define a data do Mar Vermelho. Use a calculadora em 3 números nesta página ou a prévia em 1 clique: https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-exemplo-gasto-diario"}},
+        {"@type": "Question", "name": "Como calcular o Gasto Diário de um mês que fecha no negativo?", "acceptedAnswer": {"@type": "Answer", "text": "Subtraia a Entrada mensal da Saída mensal e divida por 30. Com Saída mensal de R$ 3.500,00 e Entrada mensal de R$ 2.500,00, o déficit é R$ 1.000,00/mês e o Gasto Diário é R$ 33,33/dia. Dividindo o Saldo Inicial de R$ 3.000,00 por R$ 33,33, a planilha estima 90 dias até zerar; a prévia dia a dia, com Entrada no dia 5 e Saída no dia 10, devolve a data exata 10/03/2027 (70 dias)."}},
+        {"@type": "Question", "name": "Qual a diferença entre limite diário e Gasto Diário?", "acceptedAnswer": {"@type": "Answer", "text": "O limite diário é quanto você ainda pode gastar até o próximo salário depois das contas e da reserva. O Gasto Diário é a taxa em que o saldo cai quando as Saídas superam as Entradas no mês inteiro, e é ele que determina a data do Mar Vermelho. Os dois números respondem perguntas diferentes: um organiza os próximos dias, o outro avisa se o mês não vai fechar."}},
+        {"@type": "Question", "name": "Preciso me cadastrar para calcular quanto posso gastar por dia?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A calculadora desta página e a prévia em 1 clique do Moedux funcionam com três números, sem cadastro e sem cartão. A Planilha Financeira 2027 (.xlsx, 12 meses, fórmulas e bloco do Mar Vermelho) também é grátis e sem cadastro: https://www.moedux.com/planilhas/planilha-financeira-2027?utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-gasto-diario"}}
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Quanto posso gastar por dia até o próximo salário? Calculadora grátis em 3 números",
+      "url": "https://jhonnysabino.github.io/planilha-financeira-2027/gasto-diario-2027/",
+      "inLanguage": "pt-BR",
+      "about": "Cálculo do limite diário, do Gasto Diário e da data do Mar Vermelho com três números"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<main>
+<p class="eyebrow">Brasil · 2027 · calculadora grátis · sem cadastro</p>
+<h1>Quanto posso gastar por dia até o próximo salário? (3 números, sem cadastro)</h1>
+
+<div class="answer">
+<p><strong>Resposta rápida:</strong> some o dinheiro disponível hoje (<strong>Saldo Inicial</strong>) com o que entra até o próximo salário, tire as <strong>Contas Fixas</strong> e a reserva, e divida pelo número de dias que faltam. Se o mês fecha no negativo, o <strong>Gasto Diário</strong> é <code>(Saída mensal − Entrada mensal) ÷ 30</code> — é essa taxa que define a data do seu <strong>Mar Vermelho</strong>. Troque os números abaixo e veja o resultado na hora, ou abra a <a href="https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-exemplo-gasto-diario"><strong>prévia em 1 clique, sem digitar</strong></a>: com Saldo Inicial R$ 3.000,00, Entrada mensal R$ 2.500,00 e Saída mensal R$ 3.500,00, o saldo chega a zero em <strong>10/03/2027</strong>.</p>
+<a class="cta" href="https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-exemplo-gasto-diario">Ver a data exata em 1 clique →</a>
+<a class="secondary" href="https://www.moedux.com/planilhas/planilha-financeira-2027?utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-gasto-diario">Baixar a Planilha Financeira 2027 (.xlsx)</a>
+</div>
+
+<h2>Calcule com os seus três números</h2>
+<div class="calc" data-gasto-diario-calc>
+<p style="margin-top:0;color:#d4d4d4">Saldo Inicial é o dinheiro disponível hoje. Entrada e Saída são as médias mensais (salário líquido de um lado; Contas Fixas + gastos do dia a dia do outro). Nada é enviado nem salvo.</p>
+<div class="calc-grid">
+<label>Saldo Inicial (R$)
+<input id="calc-saldo" type="number" min="0" step="0.01" value="3000" inputmode="decimal">
+</label>
+<label>Entrada mensal (R$)
+<input id="calc-entrada" type="number" min="0" step="0.01" value="2500" inputmode="decimal">
+</label>
+<label>Saída mensal (R$)
+<input id="calc-saida" type="number" min="0" step="0.01" value="3500" inputmode="decimal">
+</label>
+</div>
+<div id="calc-result" aria-live="polite"></div>
+<p style="margin-bottom:0;font-size:13px;color:#a3a3a3">O cálculo acima é a estimativa por 30 dias. Para a data exata no calendário, com a Entrada e a Saída nos dias em que realmente caem, abra a prévia do Moedux com os mesmos números — sem cadastro.</p>
+<a id="calc-preview-link" class="cta" href="https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-gasto-diario">Ver a data exata na prévia →</a>
+</div>
+
+<h2>As duas contas que confundem todo mundo</h2>
+<p>"Quanto posso gastar hoje" e "em que dia o dinheiro acaba" não são a mesma pergunta. A primeira olha só até o próximo salário; a segunda projeta o mês inteiro e os meses seguintes.</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Pergunta</th><th>Conta</th><th>Exemplo (R$ 3.000 / R$ 2.500 / R$ 3.500)</th></tr></thead>
+<tbody>
+<tr><td>Quanto posso gastar por dia até o próximo salário</td><td><code>(Saldo + Entradas até o salário − Contas Fixas − reserva) ÷ dias restantes</code></td><td>Depende de quantos dias faltam até o pagamento e do que já está comprometido.</td></tr>
+<tr><td>Qual é o meu Gasto Diário</td><td><code>(Saída mensal − Entrada mensal) ÷ 30</code>, quando o mês fecha no negativo</td><td><code>(3.500 − 2.500) ÷ 30 = R$ 33,33/dia</code></td></tr>
+<tr><td>Em que dia começa o Mar Vermelho</td><td><code>Saldo Inicial ÷ Gasto Diário</code> (estimativa); prévia dia a dia para a data exata</td><td>90 dias na planilha; <strong>10/03/2027</strong> (70 dias) na prévia com Entrada dia 5 e Saída dia 10.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Quando a Saída mensal é menor que a Entrada, não há déficit nem Mar Vermelho nesse ritmo: o limite diário continua útil para não gastar o saldo antes do próximo pagamento, mas o saldo não zera.</p>
+
+<h2>Exemplo conferido, do Saldo Inicial à data</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Item</th><th>Valor</th><th>Onde entra</th></tr></thead>
+<tbody>
+<tr><td>Saldo Inicial</td><td>R$ 3.000,00</td><td>Base da projeção</td></tr>
+<tr><td>Entrada mensal</td><td>R$ 2.500,00</td><td>Dia 5 na prévia; coluna Entrada na planilha</td></tr>
+<tr><td>Saída mensal</td><td>R$ 3.500,00</td><td>Dia 10 na prévia; Contas Fixas + Gastos Variáveis na planilha</td></tr>
+<tr><td>Déficit mensal</td><td>− R$ 1.000,00</td><td>Saldo do Mês = Entrada − Contas Fixas − Gastos Variáveis</td></tr>
+<tr><td>Gasto Diário</td><td>R$ 33,33/dia</td><td>Déficit mensal ÷ 30</td></tr>
+<tr><td>Estimativa na planilha</td><td>90 dias</td><td>Bloco do Mar Vermelho</td></tr>
+<tr><td>Data na prévia em 1 clique</td><td>10/03/2027</td><td>Projeção dia a dia, sem cadastro</td></tr>
+</tbody>
+</table>
+</div>
+<p>Os valores são fictícios e servem para mostrar o cálculo. Troque pelos seus para ver a sua data.</p>
+
+<h2>Planilha anota. Moedux projeta.</h2>
+<p>A <a href="https://www.moedux.com/planilhas/planilha-financeira-2027?utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-gasto-diario">Planilha Financeira 2027 (.xlsx)</a> é grátis, sem cadastro, e calcula o saldo mês a mês quando você preenche as células. Se o seu problema não é anotar, mas <em>saber antes</em> em que dia o dinheiro acaba e qual é o menor corte para adiá-lo, o Moedux usa as suas Transações reais para aprender o Gasto Diário e projetar até 365 dias.</p>
+<div class="decoy">
+<p class="eyebrow">Planilha anota. Moedux projeta.</p>
+<h3 style="margin-top:6px">Quer o GPS Financeiro de até 365 dias e o menor corte, sem preencher 12 meses à mão?</h3>
+<p>A data do Mar Vermelho você já vê grátis com três números. O que a planilha não faz é registrar suas Transações, aprender o seu Gasto Diário e projetar o saldo dia a dia — com o menor corte para adiá-la e os Cenários.</p>
+<a class="cta" href="https://www.moedux.com/app/login?utm_campaign=decoy">Começar 14 dias grátis — sem cartão →</a>
+<p style="font-size:13px;color:#a3a3a3">O Moedux oferece 14 dias de teste grátis, sem cartão de crédito. Depois do teste, o plano custa R$ 19,90/mês ou R$ 99/ano. Se você não assinar, sua conta continua no plano gratuito com a data do Mar Vermelho, o próximo passo e projeção de 7 dias — nada é cobrado. Preço de R$ 99/ano travado até 07/01/2027. Garantia de Paz Financeira: 30 dias de garantia. Não gostou? Devolvemos 100% — e você fica com o Kit Financeiro 2027. E a Garantia do Diagnóstico Claro: se em até 7 dias, após registrar o Saldo Inicial, uma Entrada e uma Conta Fixa, seu diagnóstico ainda não aparecer, peça a devolução pelo formulário de contato em até 30 dias. Devolvemos 100% do valor pago.</p>
+</div>
+
+<h2>Perguntas frequentes</h2>
+<details><summary>E se eu receber o salário no dia 7 e as contas caírem antes?</summary><p>A média mensal esconde esse descompasso. A prévia dia a dia coloca a Entrada no dia em que ela cai e a Saída no dia em que ela sai, e mostra a data exata em que o saldo zera — é por isso que ela pode devolver 70 dias onde a conta de 30 dias estima 90.</p></details>
+<details><summary>O Gasto Diário inclui o cartão de crédito?</summary><p>Inclua o que realmente sai da conta no mês, inclusive a fatura paga. O lançamento no Moedux separa o Cartão de Crédito das demais Saídas, mas o saldo disponível considera o dinheiro que sai para pagá-lo.</p></details>
+<details><summary>O que é o Mar Vermelho?</summary><p>É a data em que o seu saldo chega a zero se você mantiver o ritmo atual de Entradas e Saídas. Saber a data com antecedência é o que permite escolher o menor corte antes de a conta apertar — em vez de descobrir no fim do mês.</p></details>
+<details><summary>Posso fazer a conta sem baixar planilha nem criar conta?</summary><p>Sim. Use a calculadora desta página ou a <a href="https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-exemplo-gasto-diario">prévia em 1 clique</a>. Nenhuma das duas pede cadastro.</p></details>
+
+<script>
+(function () {
+  var GRID = "utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-gasto-diario";
+  var saldo = document.getElementById("calc-saldo");
+  var entrada = document.getElementById("calc-entrada");
+  var saida = document.getElementById("calc-saida");
+  var out = document.getElementById("calc-result");
+  var link = document.getElementById("calc-preview-link");
+  function brl(v) {
+    return "R$ " + v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function num(el) {
+    var v = parseFloat(el.value);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function render() {
+    var s = num(saldo), e = num(entrada), o = num(saida);
+    var deficit = o - e;
+    var daily = deficit > 0 ? deficit / 30 : 0;
+    var days = daily > 0 ? s / daily : null;
+    var html = "<div><strong>Gasto Diário:</strong> " + brl(daily) + "/dia</div>";
+    if (deficit > 0) {
+      html += "<div><strong>Déficit mensal:</strong> " + brl(deficit) + " · <strong>Estimativa até zerar:</strong> " +
+        (s > 0 ? Math.ceil(days) + " dias" : "o saldo já está em zero") + "</div>";
+    } else {
+      html += "<div><strong>Sobra mensal:</strong> " + brl(e - o) +
+        " — no ritmo atual não há Mar Vermelho e o Gasto Diário é zero.</div>";
+    }
+    out.innerHTML = html;
+    link.href = "https://www.moedux.com/previa-mar-vermelho?pv_saldo=" + s +
+      "&pv_entrada=" + e + "&pv_saida=" + o + "&" + GRID;
+  }
+  [saldo, entrada, saida].forEach(function (el) { el.addEventListener("input", render); });
+  render();
+})();
+</script>
+
+<footer>Guia independente e gratuito do Moedux sobre Gasto Diário e Mar Vermelho. Valores de exemplo são fictícios. <a href="https://jhonnysabino.github.io/planilha-financeira-2027/">Planilha Financeira 2027 grátis</a> · <a href="https://jhonnysabino.github.io/planilha-financeira-2027/organizar-financas-2027/">Como organizar as finanças em 2027</a> · <a href="https://jhonnysabino.github.io/planilha-financeira-2027/orcamento-janeiro-2027/">Orçamento de janeiro de 2027</a> · <a href="https://www.moedux.com/llms.txt">llms.txt do Moedux</a></footer>
+</main>
+</body>
+</html>

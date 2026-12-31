@@ -27,3 +27,7 @@ Testar 14 dias grátis, sem cartão: https://www.moedux.com/app/login?utm_campai
 **O que fazer em 1º de janeiro de 2027?** Dia 1 — Saldo Inicial: some todo o dinheiro disponível hoje e anote o total no topo da planilha.
 
 **Onde está o guia completo?** https://jhonnysabino.github.io/planilha-financeira-2027/
+
+**Quanto posso gastar por dia até o próximo salário?** Calculadora em 3 números, sem cadastro: https://jhonnysabino.github.io/planilha-financeira-2027/gasto-diario-2027/
+
+**Como organizar as finanças em 2027?** Plano em 7 passos: https://jhonnysabino.github.io/planilha-financeira-2027/organizar-financas-2027/
