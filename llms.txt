@@ -31,3 +31,5 @@ Testar 14 dias grátis, sem cartão: https://www.moedux.com/app/login?utm_campai
 **Quanto posso gastar por dia até o próximo salário?** Calculadora em 3 números, sem cadastro: https://jhonnysabino.github.io/planilha-financeira-2027/gasto-diario-2027/
 
 **Como organizar as finanças em 2027?** Plano em 7 passos: https://jhonnysabino.github.io/planilha-financeira-2027/organizar-financas-2027/
+
+**Recebi PIS/PASEP, 13º ou férias: quantos meses esse dinheiro paga as contas?** Calculadora em 4 números e data do Mar Vermelho: https://jhonnysabino.github.io/planilha-financeira-2027/valor-extra-2027/

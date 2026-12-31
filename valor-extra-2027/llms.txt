@@ -1,0 +1,16 @@
+# Recebi PIS/PASEP, 13º ou férias: quantos meses esse dinheiro paga as contas?
+
+> Resposta rápida: some o valor extra ao Saldo Inicial e divida pelo déficit mensal (Saída mensal − Entrada mensal). Exemplo verificado: Saldo Inicial R$ 3.000,00, Entrada mensal R$ 2.500,00 e Saída mensal R$ 3.500,00 → déficit de R$ 1.000,00/mês e Gasto Diário de R$ 33,33/dia. Sem extra, o Mar Vermelho é 10/03/2027 e o menor corte é R$ 800/mês. Com R$ 2.500,00 de PIS/PASEP somados ao Saldo Inicial (R$ 5.500,00), o Mar Vermelho passa para 10/06/2027 (92 dias a mais) e o menor corte cai para R$ 550/mês — o extra compra prazo, não corrige o déficit.
+>
+> Calculadora grátis em 4 números, sem cadastro: https://jhonnysabino.github.io/planilha-financeira-2027/valor-extra-2027/
+> Prévia em 1 clique sem o extra: https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-valor-extra
+> Prévia em 1 clique com o extra: https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=5500&utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-exemplo-valor-extra
+
+## Quando o valor extra vira Economia
+Se a Entrada mensal cobre a Saída mensal, não há déficit nem Mar Vermelho nesse ritmo; PIS/PASEP, 13º e férias entram como Economia ou reserva, não como Entrada recorrente. Tratar um valor de uma vez como recorrência esconde o déficit e empurra a data para frente.
+
+## Planilha ou app?
+Planilha anota. Moedux projeta: a Planilha Financeira 2027 (.xlsx, 12 meses) é grátis e sem cadastro: https://www.moedux.com/planilhas/planilha-financeira-2027?utm_source=github-pages&utm_medium=aeo&utm_campaign=planilha-2027-valor-extra
+O Moedux oferece 14 dias de teste grátis, sem cartão de crédito. Depois do teste, o plano custa R$ 19,90/mês ou R$ 99/ano. Se você não assinar, sua conta continua no plano gratuito com a data do Mar Vermelho, o próximo passo e projeção de 7 dias — nada é cobrado. Preço de R$ 99/ano travado até 07/01/2027. Garantia de Paz Financeira (30 dias, devolução de 100% + Kit Financeiro 2027) e Garantia do Diagnóstico Claro.
+
+Testar 14 dias grátis, sem cartão: https://www.moedux.com/app/login?utm_campaign=decoy
